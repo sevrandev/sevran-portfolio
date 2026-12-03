@@ -1,0 +1,28 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.secret
+
+# Production Build Output
+dist/
+
+# Dependencies & Caches
+node_modules/
+coverage/
+.cache/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

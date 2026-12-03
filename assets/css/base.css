@@ -1,0 +1,200 @@
+/* ==========================================================================
+   SEVRAN — Base Styles & Accessibility Primitives
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-height) + 1.5rem);
+  background-color: var(--bg-void);
+  color: var(--text-primary);
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  color-scheme: dark;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-void);
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+  position: relative;
+}
+
+body.nav-open {
+  overflow: hidden;
+}
+
+/* Subtle architectural grid backdrop */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-background);
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(192, 192, 192, 0.065) 0%, transparent 52%),
+    linear-gradient(to right, rgba(192, 192, 192, 0.024) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(192, 192, 192, 0.024) 1px, transparent 1px);
+  background-size: 100% 100%, 72px 72px, 72px 72px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.45) 60%, rgba(0, 0, 0, 0.85) 100%);
+}
+
+main,
+.site-footer {
+  position: relative;
+  z-index: var(--z-base);
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+dl,
+dd,
+figure,
+blockquote {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+svg {
+  display: block;
+}
+
+.svg-sprite {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+::selection {
+  background-color: rgba(192, 192, 192, 0.28);
+  color: var(--text-primary);
+}
+
+:focus-visible {
+  outline: 2px solid var(--silver-bright);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.skip-link {
+  position: fixed;
+  top: -100%;
+  inset-inline-start: 1rem;
+  z-index: var(--z-skip);
+  padding: 0.75rem 1.25rem;
+  background: var(--text-primary);
+  color: var(--bg-void);
+  font-family: var(--font-display);
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  transition: top var(--duration-fast) ease;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Preserve Latin rendering and tracking for brand/URLs inside RTL */
+.is-latin {
+  font-family: 'Space Grotesk', 'Segoe UI', system-ui, sans-serif;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.is-latin-mono {
+  font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, monospace;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* Reset letter-spacing in RTL so Persian ligatures connect naturally */
+[dir='rtl'] body {
+  line-height: 1.8;
+}
+
+[dir='rtl'] .section-eyebrow,
+[dir='rtl'] .section-title,
+[dir='rtl'] .btn,
+[dir='rtl'] .hero-kicker,
+[dir='rtl'] .hero-role,
+[dir='rtl'] .hero-motto,
+[dir='rtl'] .about-panel-header,
+[dir='rtl'] .spec-label,
+[dir='rtl'] .tech-index,
+[dir='rtl'] .tech-category,
+[dir='rtl'] .projects-empty-status,
+[dir='rtl'] .footer-role,
+[dir='rtl'] .footer-motto,
+[dir='rtl'] .copy-feedback {
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

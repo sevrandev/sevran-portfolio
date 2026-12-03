@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — SEVRAN</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#050505">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script>
+    (() => {
+      try {
+        const stored = window.localStorage.getItem('sevran_lang');
+        const lang = stored === 'fa' ? 'fa' : 'en';
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === 'fa' ? 'rtl' : 'ltr';
+      } catch {
+        // Ignore storage errors.
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&family=Vazirmatn:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+</head>
+<body>
+  <main class="container" style="min-height: 100vh; display: grid; place-items: center; padding-block: 3rem;">
+    <section
+      style="max-width: 32rem; width: 100%; padding: 2.5rem; border-radius: var(--radius-lg); border: 1px solid var(--border-medium); background: var(--gradient-surface-sheen), var(--bg-surface); text-align: center; display: flex; flex-direction: column; align-items: center; gap: 1.15rem;"
+    >
+      <p class="is-latin-mono" style="font-size: 0.75rem; letter-spacing: 0.18em; color: var(--silver-primary);">
+        404 // SEVRAN
+      </p>
+      <h1 id="notfound-title" style="font-family: var(--font-display); font-size: clamp(1.75rem, 4vw, 2.25rem); color: var(--text-primary);">
+        Page Not Found
+      </h1>
+      <p id="notfound-text" style="color: var(--text-muted); font-size: 0.975rem; line-height: 1.7;">
+        The requested route does not exist or has been moved.
+      </p>
+      <a class="btn btn-primary" href="/" id="notfound-cta" style="margin-top: 0.5rem;">
+        Return to SEVRAN
+      </a>
+    </section>
+  </main>
+  <script>
+    (() => {
+      if (document.documentElement.lang === 'fa') {
+        document.title = '۴۰۴ — صفحه یافت نشد | SEVRAN';
+        document.getElementById('notfound-title').textContent = 'صفحه مورد نظر یافت نشد';
+        document.getElementById('notfound-text').textContent = 'مسیر درخواستی وجود ندارد یا جابه‌جا شده است.';
+        document.getElementById('notfound-cta').textContent = 'بازگشت به صفحه اصلی SEVRAN';
+      }
+    })();
+  </script>
+</body>
+</html>

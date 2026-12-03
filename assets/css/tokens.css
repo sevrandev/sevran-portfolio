@@ -1,0 +1,81 @@
+/* ==========================================================================
+   SEVRAN — Design Tokens
+   ========================================================================== */
+
+:root {
+  /* Core Dark Palette */
+  --bg-void: #050505;
+  --bg-elevated: #0a0a0c;
+  --bg-surface: #0f0f12;
+  --bg-surface-hover: #141418;
+  --bg-glass: rgba(5, 5, 5, 0.72);
+  --bg-glass-scrolled: rgba(5, 5, 5, 0.9);
+
+  /* Metallic Silver & Text */
+  --silver-bright: #f4f4f6;
+  --silver-primary: #c0c0c0;
+  --silver-muted: #8a8a93;
+  --silver-dim: #55555e;
+  --text-primary: #ffffff;
+  --text-secondary: #c4c4cc;
+  --text-muted: #8c8c96;
+
+  /* Borders & Glows */
+  --border-subtle: rgba(192, 192, 192, 0.12);
+  --border-medium: rgba(192, 192, 192, 0.24);
+  --border-strong: rgba(255, 255, 255, 0.42);
+  --glow-silver-soft: 0 0 36px rgba(192, 192, 192, 0.08);
+  --glow-silver-hover: 0 8px 32px rgba(0, 0, 0, 0.65), 0 0 24px rgba(192, 192, 192, 0.14);
+
+  /* Gradients */
+  --gradient-silver-text: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #e2e2e6 42%,
+    #9f9fa8 100%
+  );
+  --gradient-surface-sheen: linear-gradient(
+    165deg,
+    rgba(255, 255, 255, 0.035) 0%,
+    rgba(255, 255, 255, 0.008) 45%,
+    rgba(0, 0, 0, 0.2) 100%
+  );
+
+  /* Typography */
+  --font-display: 'Space Grotesk', 'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-persian: 'Vazirmatn', 'Segoe UI', 'Tahoma', system-ui, sans-serif;
+
+  /* Spacing & Sizing */
+  --container-max: 1200px;
+  --container-pad: clamp(1.25rem, 4vw, 2.5rem);
+  --section-space: clamp(4.5rem, 8vw, 7.5rem);
+  --header-height: 4.5rem;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 9999px;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 160ms;
+  --duration-base: 260ms;
+  --duration-slow: 420ms;
+
+  /* Layering */
+  --z-background: 0;
+  --z-base: 1;
+  --z-backdrop: 45;
+  --z-drawer: 50;
+  --z-header: 60;
+  --z-skip: 100;
+}
+
+:root[dir='rtl'] {
+  --font-display: var(--font-persian);
+  --font-sans: var(--font-persian);
+  --font-mono: var(--font-persian);
+}

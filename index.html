@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEVRAN — Sevran Developer | Software Developer</title>
+  <meta
+    name="description"
+    content="SEVRAN (Sevran Developer) is an independent software developer focused on building practical solutions, exploring technologies, and turning ideas into reality."
+  >
+  <meta name="author" content="SEVRAN">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#050505">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SEVRAN — Software Developer">
+  <meta
+    property="og:description"
+    content="Independent software developer focused on building practical solutions, exploring technologies, and turning ideas into reality. CODE · DEVELOP · INNOVATE."
+  >
+  <meta property="og:site_name" content="SEVRAN">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="SEVRAN — Software Developer">
+  <meta
+    name="twitter:description"
+    content="Independent software developer. CODE · DEVELOP · INNOVATE."
+  >
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Set initial language and direction pre-paint to prevent RTL/LTR flash -->
+  <script>
+    (() => {
+      try {
+        const param = new URLSearchParams(window.location.search).get('lang');
+        const stored = window.localStorage.getItem('sevran_lang');
+        const lang = param === 'fa' || param === 'en' ? param : (stored === 'fa' || stored === 'en' ? stored : 'en');
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === 'fa' ? 'rtl' : 'ltr';
+      } catch {
+        // Ignore storage access errors.
+      }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&family=Vazirmatn:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "SEVRAN",
+      "alternateName": "Sevran Developer",
+      "jobTitle": "Software Developer",
+      "description": "Independent software developer focused on building practical solutions, exploring technologies, and turning ideas into reality.",
+      "sameAs": [
+        "https://github.com/sevrandev"
+      ]
+    }
+  </script>
+</head>
+<body id="top">
+  <!-- Shared Inline SVG Symbol Definitions (kept visually collapsed without display:none so gradients render reliably) -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="sevranMarkGradTop" x1="15%" y1="10%" x2="85%" y2="85%">
+        <stop offset="0%" stop-color="#FFFFFF" />
+        <stop offset="50%" stop-color="#D4D4DB" />
+        <stop offset="100%" stop-color="#8C8C96" />
+      </linearGradient>
+      <linearGradient id="sevranMarkGradBot" x1="15%" y1="15%" x2="85%" y2="90%">
+        <stop offset="0%" stop-color="#D6D6DD" />
+        <stop offset="55%" stop-color="#9B9BA4" />
+        <stop offset="100%" stop-color="#606068" />
+      </linearGradient>
+      <symbol id="icon-sevran-mark" viewBox="0 0 100 100">
+        <path
+          d="M32 16 H80 V30 H37 L34 33 V40 L37 43 H55 L41 57 H32 L20 45 V28 Z"
+          fill="url(#sevranMarkGradTop)"
+        />
+        <path
+          d="M68 84 H20 V70 H63 L66 67 V60 L63 57 H45 L59 43 H68 L80 55 V72 Z"
+          fill="url(#sevranMarkGradBot)"
+        />
+      </symbol>
+      <symbol id="icon-github" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
+        />
+      </symbol>
+      <symbol id="icon-arrow-forward" viewBox="0 0 24 24">
+        <path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="m12 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="icon-arrow-external" viewBox="0 0 24 24">
+        <path d="M7 17 17 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M7 7h10v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main-content" data-i18n="skipLink">Skip to main content</a>
+  <span class="sr-only" id="lang-status" role="status" aria-live="polite"></span>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a
+        class="brand-link is-latin"
+        href="#top"
+        aria-label="SEVRAN home"
+        data-i18n-attr="aria-label:a11y.brandHome"
+      >
+        <span class="brand-mark-sm" aria-hidden="true">
+          <svg viewBox="0 0 100 100">
+            <use href="#icon-sevran-mark" />
+          </svg>
+        </span>
+        <span class="brand-wordmark">SEVRAN</span>
+      </a>
+
+      <nav
+        class="desktop-nav"
+        aria-label="Primary navigation"
+        data-i18n-attr="aria-label:a11y.primaryNav"
+      >
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#about" data-i18n="nav.about">About</a></li>
+          <li><a class="nav-link" href="#technologies" data-i18n="nav.technologies">Technologies</a></li>
+          <li><a class="nav-link" href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a class="nav-link" href="#github" data-i18n="nav.github">GitHub</a></li>
+          <li><a class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div
+          class="lang-switch"
+          role="group"
+          aria-label="Language selector"
+          data-i18n-attr="aria-label:a11y.langGroup"
+        >
+          <button
+            class="lang-btn is-latin"
+            type="button"
+            lang="en"
+            data-lang-option="en"
+            aria-pressed="true"
+            aria-label="Switch language to English"
+            data-i18n-attr="aria-label:a11y.switchEn"
+          >
+            EN
+          </button>
+          <button
+            class="lang-btn"
+            type="button"
+            lang="fa"
+            data-lang-option="fa"
+            aria-pressed="false"
+            aria-label="Switch language to Persian"
+            data-i18n-attr="aria-label:a11y.switchFa"
+          >
+            فا
+          </button>
+        </div>
+
+        <a
+          class="header-github-pill is-latin-mono"
+          href="https://github.com/sevrandev"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="SEVRAN on GitHub (opens in new tab)"
+          data-i18n-attr="aria-label:a11y.githubPill"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <use href="#icon-github" />
+          </svg>
+          <span>sevrandev</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Open navigation menu"
+        >
+          <span class="menu-toggle-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-backdrop" id="mobile-nav-backdrop" aria-hidden="true"></div>
+  <nav
+    class="mobile-nav"
+    id="mobile-nav"
+    aria-label="Mobile navigation"
+    aria-hidden="true"
+    data-i18n-attr="aria-label:a11y.mobileNav"
+  >
+    <ul class="mobile-nav-list">
+      <li>
+        <a class="mobile-nav-link" href="#about">
+          <span data-i18n="nav.about">About</span>
+          <span class="mobile-nav-index" data-i18n="nav.idx1">01</span>
+        </a>
+      </li>
+      <li>
+        <a class="mobile-nav-link" href="#technologies">
+          <span data-i18n="nav.technologies">Technologies</span>
+          <span class="mobile-nav-index" data-i18n="nav.idx2">02</span>
+        </a>
+      </li>
+      <li>
+        <a class="mobile-nav-link" href="#projects">
+          <span data-i18n="nav.projects">Projects</span>
+          <span class="mobile-nav-index" data-i18n="nav.idx3">03</span>
+        </a>
+      </li>
+      <li>
+        <a class="mobile-nav-link" href="#github">
+          <span data-i18n="nav.github">GitHub</span>
+          <span class="mobile-nav-index" data-i18n="nav.idx4">04</span>
+        </a>
+      </li>
+      <li>
+        <a class="mobile-nav-link" href="#contact">
+          <span data-i18n="nav.contact">Contact</span>
+          <span class="mobile-nav-index" data-i18n="nav.idx5">05</span>
+        </a>
+      </li>
+    </ul>
+
+    <div class="mobile-nav-footer">
+      <a
+        class="btn btn-secondary"
+        href="https://github.com/sevrandev"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-i18n="github.cta"
+      >
+        Visit GitHub
+      </a>
+      <p class="mobile-nav-tagline" data-i18n="hero.motto">CODE · DEVELOP · INNOVATE</p>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <section class="hero-section" id="hero" aria-labelledby="hero-heading">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="hero-kicker reveal">
+              <span class="hero-kicker-dot" aria-hidden="true"></span>
+              <span data-i18n="hero.kicker">SEVRAN DEVELOPER</span>
+            </div>
+
+            <div class="hero-title-group reveal" style="--reveal-delay: 70ms;">
+              <h1 class="hero-title is-latin" id="hero-heading">SEVRAN</h1>
+              <p class="hero-role" data-i18n="hero.role">SOFTWARE DEVELOPER</p>
+              <p class="hero-motto" data-i18n="hero.motto">CODE · DEVELOP · INNOVATE</p>
+            </div>
+
+            <p class="hero-description reveal" style="--reveal-delay: 140ms;" data-i18n="hero.description">
+              I'm a software developer focused on building practical solutions, exploring technologies, and turning ideas into reality.
+            </p>
+
+            <div class="hero-actions reveal" style="--reveal-delay: 210ms;">
+              <a class="btn btn-primary" href="#projects">
+                <span data-i18n="hero.ctaWork">Explore My Work</span>
+                <svg class="icon-arrow-forward" viewBox="0 0 24 24" aria-hidden="true">
+                  <use href="#icon-arrow-forward" />
+                </svg>
+              </a>
+              <a class="btn btn-secondary" href="#contact">
+                <span data-i18n="hero.ctaContact">Contact Me</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal" style="--reveal-delay: 120ms;">
+            <div class="emblem-frame">
+              <span class="emblem-corner emblem-corner--tl" aria-hidden="true"></span>
+              <span class="emblem-corner emblem-corner--tr" aria-hidden="true"></span>
+              <span class="emblem-corner emblem-corner--bl" aria-hidden="true"></span>
+              <span class="emblem-corner emblem-corner--br" aria-hidden="true"></span>
+
+              <svg
+                class="emblem-svg"
+                viewBox="0 0 120 120"
+                fill="none"
+                role="img"
+                aria-label="Geometric S brand emblem for SEVRAN"
+                data-i18n-attr="aria-label:a11y.heroEmblem"
+              >
+                <defs>
+                  <linearGradient id="heroRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.32" />
+                    <stop offset="50%" stop-color="#C0C0C0" stop-opacity="0.08" />
+                    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.22" />
+                  </linearGradient>
+                </defs>
+
+                <circle cx="60" cy="60" r="52" stroke="url(#heroRingGrad)" stroke-width="1" />
+                <circle cx="60" cy="60" r="42" stroke="#C0C0C0" stroke-opacity="0.1" stroke-dasharray="3 5" stroke-width="1" />
+                <line x1="60" y1="4" x2="60" y2="12" stroke="#C0C0C0" stroke-opacity="0.35" stroke-width="1" />
+                <line x1="60" y1="108" x2="60" y2="116" stroke="#C0C0C0" stroke-opacity="0.35" stroke-width="1" />
+                <line x1="4" y1="60" x2="12" y2="60" stroke="#C0C0C0" stroke-opacity="0.35" stroke-width="1" />
+                <line x1="108" y1="60" x2="116" y2="60" stroke="#C0C0C0" stroke-opacity="0.35" stroke-width="1" />
+
+                <use href="#icon-sevran-mark" x="10" y="10" width="100" height="100" />
+              </svg>
+
+              <div class="emblem-meta is-latin-mono" aria-hidden="true">
+                <span>SYS // SEVRAN</span>
+                <span>001</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="about.eyebrow">01 / About Me</span>
+          <h2 class="section-title" id="about-heading" data-i18n="about.title">
+            Independent software craftsmanship, built with clarity.
+          </h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-prose reveal" style="--reveal-delay: 80ms;">
+            <p class="about-lead" data-i18n="about.lead">
+              Sevran is an independent software developer brand dedicated to thoughtful engineering, clean execution, and continuous technical exploration.
+            </p>
+            <p data-i18n="about.p1">
+              Working under the name Sevran Developer, my focus is on solving real problems with structured, maintainable code—moving deliberately from initial concept to dependable implementation without unnecessary complexity.
+            </p>
+            <p data-i18n="about.p2">
+              Whether building for the web, designing backend logic, or working closer to systems and databases, I value clarity, precision, and steady craftsmanship at every step of the development process.
+            </p>
+          </div>
+
+          <aside
+            class="about-panel reveal"
+            style="--reveal-delay: 140ms;"
+            aria-label="Brand overview"
+            data-i18n-attr="aria-label:a11y.aboutPanel"
+          >
+            <div class="about-panel-header">
+              <span data-i18n="about.panelHeader">Identity Profile</span>
+              <span data-i18n="about.panelBadge">Independent</span>
+            </div>
+            <dl class="spec-list">
+              <div class="spec-item">
+                <dt class="spec-label" data-i18n="about.labelBrand">Brand Name</dt>
+                <dd class="spec-value is-latin">SEVRAN</dd>
+              </div>
+              <div class="spec-item">
+                <dt class="spec-label" data-i18n="about.labelDisplay">Display Name</dt>
+                <dd class="spec-value" data-i18n="about.valueDisplay">Sevran Developer</dd>
+              </div>
+              <div class="spec-item">
+                <dt class="spec-label" data-i18n="about.labelDiscipline">Discipline</dt>
+                <dd class="spec-value" data-i18n="about.valueDiscipline">Software Development</dd>
+              </div>
+              <div class="spec-item">
+                <dt class="spec-label" data-i18n="about.labelEthos">Ethos</dt>
+                <dd class="spec-value" data-i18n="about.valueEthos">CODE · DEVELOP · INNOVATE</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="technologies" aria-labelledby="technologies-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="tech.eyebrow">02 / Technologies &amp; Tools</span>
+          <h2 class="section-title" id="technologies-heading" data-i18n="tech.title">
+            Core languages, databases, and developer environment.
+          </h2>
+          <p class="section-subtitle" data-i18n="tech.subtitle">
+            The foundational technologies and daily tools used across web interfaces, application logic, data modeling, and version control.
+          </p>
+        </div>
+
+        <ul
+          class="tech-grid"
+          aria-label="Technologies and tools"
+          data-i18n-attr="aria-label:a11y.techList"
+        >
+          <li class="tech-card reveal" style="--reveal-delay: 0ms;">
+            <div class="tech-card-top">
+              <span class="tech-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 3h16l-1.5 15L12 21l-6.5-3L4 3Z" />
+                  <path d="M16 7.5H8.5l.4 4h6.7l-.5 4.2L12 16.7l-3.1-1-.2-1.8" />
+                </svg>
+              </span>
+              <span class="tech-index" data-i18n="tech.idx01">01</span>
+            </div>
+            <div class="tech-meta">
+              <h3 class="tech-name is-latin">HTML</h3>
+              <span class="tech-category" data-i18n="tech.catMarkup">Markup</span>
+            </div>
+          </li>
+
+          <li class="tech-card reveal" style="--reveal-delay: 25ms;">
+            <div class="tech-card-top">
+              <span class="tech-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 3h16l-1.5 15L12 21l-6.5-3L4 3Z" />
+                  <path d="M8.5 7.5h7l-.35 3.6h-4.4" />
+                  <path d="M15.15 11.1l-.45 4.25-2.7 1-2.7-1-.2-1.5" />
+                </svg>
+              </span>
+              <span class="tech-index" data-i18n="tech.idx02">02</span>
+            </div>
+            <div class="tech-meta">
+              <h3 class="tech-name is-latin">CSS</h3>
+              <span class="tech-category" data-i18n="tech.catStyling">Styling</span>
+            </div>
+          </li>
+
+          <li class="tech-card reveal" style="--reveal-delay: 50ms;">
+            <div class="tech-card-top">
+              <span class="tech-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="3" />
+                  <path d="M10.5 11v4.75a1.75 1.75 0 0 1-3.2.95" />
+                  <path d="M17.2 12.1c-.4-.7-1.1-1.1-2-1.1-1.1 0-1.9.6-1.9 1.5 0 1 .9 1.4 2.1 1.8 1.2.4 2 .8 2 1.9 0 1.1-.9 1.8-2.2 1.8-1.1 0-1.9-.5-2.4-1.2" />
+                </svg>
+              </span>
+              <span class="tech-index" data-i18n="tech.idx03">03</span>
+            </div>
+            <div class="tech-meta">
+              <h3 class="tech-name is-latin">JavaScript</h3>
+              <span class="tech-category" data-i18n="tech.catLanguage">Language</span>
+            </div>
+          </li>
+
+          <li class="tech-card reveal" style="--reveal-delay: 75ms;">
+            <div class="tech-card-top">
+              <span class="tech-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="12" rx="10" ry="6.25" />
+                  <path d="M5.5 14.5V9.8h1.8a1.3 1.3 0 0 1 0 2.6H5.5" />
+                  <path d="M10.7 14.2V8.8" />
+                  <path d="M10.7 11.4c.5-.8 1.1-1.1 1.7-1.1.9 0 1.3.6 1.3 1.5v2.4" />
+                  <path d="M16 14.5V9.8h1.8a1.3 1.3 0 0 1 0 2.6H16" />
+                </svg>
+              </span>
+              <span class="tech-index" data-i18n="tech.idx04">04</span>
+            </div>
+            <div class="tech-meta">
+              <h3 class="tech-name is-latin">PHP</h3>
+              <span class="tech-category" data-i18n="tech.catLanguage">Language</span>
+            </div>
+          </li>
+
+          <li class="tech-card reveal" style="--reveal-delay: 100ms;">
+            <div class="tech-card-top">
+              <span class="tech-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3c-3.2 0-3.5 1.4-3.5 2.9v2.2h4v1H6.5C4.5 9.1 3 10.4 3 13c0 2.4 1.3 3.7 3.2 3.7h1.4v-2.1c0-1.6 1.3-2.9 3-2.9h3.9c1.3 0 2.5-1 2.5-2.4V5.9C17 4.2 15.5 3 12 3Z" />
+                  <path d="M12 21c3.2 0 3.5-1.4 3.5-2.9v-2.2h-4v-1h6c2 0 3.5-1.3 3.5-3.9 0-2.4-1.3-3.7-3.2-3.7h-1.4v2.1c0 1.6-1.3 2.9-3 2.9H9.5c-1.3 0-2.5 1-2.5 2.4v3.4C7 19.8 8.5 21 12 21Z" />
+                  <circle cx="10.2" cy="5.8" r="0.65" fill="currentColor" stroke="none" />
+                  <circle cx="13.8" cy="18.2" r="0.65" fill="currentColor" stroke="none" />
+                </svg>
+              </span>
+              <span class="tech-index" data-i18n="tech.idx05">05</span>
+            </div>
+            <div class="tech-meta">
+              <h3 class="tech-name is-latin">Python</h3>
+              <span class="tech-category" data-i18n="tech.catLanguage">Language</span>
+            </div>
+          </li>
+
+          <li class="tech-card reveal" style="--reveal-delay: 125ms;">
+            <div class="tech-card-top">
+              <span class="tech-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 12h9.5v3.5A4.5 4.5 0 0 1 11 20h-.5A4.5 4.5 0 0 1 6 15.5V12Z" />
+                  <path d="M15.5 13h2a2 2 0 0 1 0 4h-2" />
+                  <path d="M5 21h12" />
+                  <path d="M9.5 3.5c1.5 1.4-1.5 2.7 0 4.5" />
+                  <path d="M13 4.5c1.3 1.2-1.3 2.3 0 3.8" />
+                </svg>
+              </span>
+              <span class="tech-index" data-i18n="tech.idx06">06</span>
+            </div>
+            <div class="tech-meta">
+              <h3 class="tech-name is-latin">Java</h3>
+              <span class="tech-category" data-i18n="tech.catLanguage">Language</span>
+            </div>
+          </li>
+
+          <li class="tech-card reveal" style="--reveal-delay: 150ms;">
+            <div class="tech-card-top">
+              <span class="tech-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2.5 20.2 7.2v9.6L12 21.5 3.8 16.8V7.2L12 2.5Z" />
+                  <path d="M11.3 9.7a3.2 3.2 0 1 0 0 4.6" />
+                  <path d="M13.5 12h3" />
+                  <path d="M15 10.5v3" />
+                  <path d="M17.5 12h2" />
+                  <path d="M18.5 11v2" />
+                </svg>
+              </span>
+              <span class="tech-index" data-i18n="tech.idx07">07</span>
+            </div>
+            <div class="tech-meta">
+              <h3 class="tech-name is-latin">C++</h3>
+              <span class="tech-category" data-i18n="tech.catLanguage">Language</span>
+            </div>
+          </li>
+
+          <li class="tech-card reveal" style="--reveal-delay: 175ms;">
+            <div class="tech-card-top">
+              <span class="tech-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5.5" rx="7.5" ry="2.75" />
+                  <path d="M4.5 5.5v13c0 1.5 3.36 2.75 7.5 2.75s7.5-1.25 7.5-2.75v-13" />
+                  <path d="M4.5 12c0 1.5 3.36 2.75 7.5 2.75s7.5-1.25 7.5-2.75" />
+                </svg>
+              </span>
+              <span class="tech-index" data-i18n="tech.idx08">08</span>
+            </div>
+            <div class="tech-meta">
+              <h3 class="tech-name is-latin">SQL</h3>
+              <span class="tech-category" data-i18n="tech.catDatabase">Database</span>
+            </div>
+          </li>
+
+          <li class="tech-card reveal" style="--reveal-delay: 200ms;">
+            <div class="tech-card-top">
+              <span class="tech-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4.5" y="4.5" width="15" height="15" rx="2.5" transform="rotate(45 12 12)" />
+                  <path d="M9.5 6.5 12 9v6" />
+                  <path d="m12 9 3 3" />
+                  <circle cx="12" cy="9" r="1.35" fill="currentColor" stroke="none" />
+                  <circle cx="12" cy="15.5" r="1.35" fill="currentColor" stroke="none" />
+                  <circle cx="15.5" cy="12.5" r="1.35" fill="currentColor" stroke="none" />
+                </svg>
+              </span>
+              <span class="tech-index" data-i18n="tech.idx09">09</span>
+            </div>
+            <div class="tech-meta">
+              <h3 class="tech-name is-latin">Git</h3>
+              <span class="tech-category" data-i18n="tech.catVcs">Version Control</span>
+            </div>
+          </li>
+
+          <li class="tech-card reveal" style="--reveal-delay: 225ms;">
+            <div class="tech-card-top">
+              <span class="tech-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <use href="#icon-github" />
+                </svg>
+              </span>
+              <span class="tech-index" data-i18n="tech.idx10">10</span>
+            </div>
+            <div class="tech-meta">
+              <h3 class="tech-name is-latin">GitHub</h3>
+              <span class="tech-category" data-i18n="tech.catHosting">Code Hosting</span>
+            </div>
+          </li>
+
+          <li class="tech-card reveal" style="--reveal-delay: 250ms;">
+            <div class="tech-card-top">
+              <span class="tech-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16.5 3.2 20 4.9v14.2l-3.5 1.7V3.2Z" />
+                  <path d="M16.5 3.2 4 14.9l1.5 1.1 11-8.2" />
+                  <path d="M16.5 20.8 4 9.1 5.5 8l11 8.2" />
+                </svg>
+              </span>
+              <span class="tech-index" data-i18n="tech.idx11">11</span>
+            </div>
+            <div class="tech-meta">
+              <h3 class="tech-name is-latin">Visual Studio Code</h3>
+              <span class="tech-category" data-i18n="tech.catEditor">Code Editor</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="projects.eyebrow">03 / Projects</span>
+          <h2 class="section-title" id="projects-heading" data-i18n="projects.title">
+            Selected work &amp; engineering showcase.
+          </h2>
+          <p class="section-subtitle" data-i18n="projects.subtitle">
+            Dedicated space for original software builds, experiments, and production releases.
+          </p>
+        </div>
+
+        <div id="projects-container" class="reveal" style="--reveal-delay: 80ms;">
+          <div class="projects-empty">
+            <div class="projects-empty-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="16" rx="2.5" />
+                <path d="M3 9h18" />
+                <path d="m9.5 14 2 2-2 2" />
+                <path d="M13.5 18h2.5" />
+              </svg>
+            </div>
+            <span class="projects-empty-status" data-i18n="projects.emptyStatus">
+              Showcase Ready · No Releases Published Yet
+            </span>
+            <h3 class="projects-empty-title" data-i18n="projects.emptyTitle">
+              Projects will appear here as they become available.
+            </h3>
+            <p class="projects-empty-text" data-i18n="projects.emptyText">
+              Work is currently being developed and curated. Rather than displaying placeholder demos, real software projects and repositories will be published directly to this showcase once ready.
+            </p>
+            <a
+              class="btn btn-secondary"
+              href="https://github.com/sevrandev"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span data-i18n="projects.emptyCta">Follow Progress on GitHub</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <use href="#icon-arrow-external" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="github" aria-labelledby="github-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="github.eyebrow">04 / GitHub</span>
+          <h2 class="section-title" id="github-heading" data-i18n="github.title">
+            Source code &amp; repositories.
+          </h2>
+        </div>
+
+        <div class="github-card reveal" style="--reveal-delay: 80ms;">
+          <div class="github-card-main">
+            <div class="github-handle-badge is-latin-mono">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <use href="#icon-github" />
+              </svg>
+              <span>github.com/sevrandev</span>
+            </div>
+            <h3 class="github-title" data-i18n="github.cardTitle">
+              Explore ongoing code directly on GitHub.
+            </h3>
+            <p class="github-text" data-i18n="github.text">
+              Public repositories, technical explorations, and future project releases under Sevran Developer are hosted on GitHub.
+            </p>
+          </div>
+
+          <div class="github-action">
+            <a
+              class="btn btn-primary"
+              href="https://github.com/sevrandev"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span data-i18n="github.cta">Visit GitHub</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <use href="#icon-arrow-external" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="contact.eyebrow">05 / Contact</span>
+          <h2 class="section-title" id="contact-heading" data-i18n="contact.title">
+            Connect with SEVRAN.
+          </h2>
+        </div>
+
+        <div class="contact-panel reveal" style="--reveal-delay: 80ms;">
+          <div class="contact-info">
+            <h3 class="contact-title" data-i18n="contact.cardTitle">Direct GitHub Profile</h3>
+            <p class="contact-description" data-i18n="contact.description">
+              For software updates, collaboration inquiries, or following new work as it ships, connect directly through the official SEVRAN GitHub profile.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="contact-link-box">
+              <a
+                class="contact-link-url is-latin-mono"
+                href="https://github.com/sevrandev"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <use href="#icon-github" />
+                </svg>
+                <span>https://github.com/sevrandev</span>
+              </a>
+            </div>
+
+            <div class="contact-buttons">
+              <a
+                class="btn btn-primary"
+                href="https://github.com/sevrandev"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span data-i18n="contact.openProfile">Open GitHub Profile</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <use href="#icon-arrow-external" />
+                </svg>
+              </a>
+              <button
+                class="btn btn-ghost"
+                id="copy-github-btn"
+                type="button"
+                data-copy-value="https://github.com/sevrandev"
+              >
+                <span id="copy-github-label">Copy URL</span>
+              </button>
+            </div>
+            <p class="copy-feedback" id="copy-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand-block">
+          <div class="footer-brand-row">
+            <span class="brand-mark-sm" aria-hidden="true">
+              <svg viewBox="0 0 100 100">
+                <use href="#icon-sevran-mark" />
+              </svg>
+            </span>
+            <span class="footer-brand-name is-latin">SEVRAN</span>
+          </div>
+          <p class="footer-role" data-i18n="footer.role">SOFTWARE DEVELOPER</p>
+          <p class="footer-motto" data-i18n="footer.motto">CODE · DEVELOP · INNOVATE</p>
+        </div>
+
+        <nav aria-label="Footer navigation" data-i18n-attr="aria-label:a11y.footerNav">
+          <ul class="footer-links">
+            <li><a class="footer-link" href="#about" data-i18n="nav.about">About</a></li>
+            <li><a class="footer-link" href="#technologies" data-i18n="nav.technologies">Technologies</a></li>
+            <li><a class="footer-link" href="#projects" data-i18n="nav.projects">Projects</a></li>
+            <li><a class="footer-link" href="#github" data-i18n="nav.github">GitHub</a></li>
+            <li><a class="footer-link" href="#contact" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy is-latin-mono" data-i18n="footer.copy">© SEVRAN</p>
+        <a class="footer-link" href="#top" data-i18n="footer.backToTop">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="assets/js/i18n.js"></script>
+  <script defer src="assets/js/projects.js"></script>
+  <script defer src="assets/js/main.js"></script>
+</body>
+</html>
